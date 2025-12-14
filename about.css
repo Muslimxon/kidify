@@ -15,7 +15,7 @@
     font-family: "DM Sans", sans-serif;
 }
 
-.conteiner{
+.container{
     width: 100%;
     max-width: 1920px;
     margin: auto;
@@ -342,7 +342,7 @@
 
 
 @media (max-width:428px) {
-    .conteiner{
+    .container{
         width: 100%;
         max-width: 428px;
         padding: 0 10px;
